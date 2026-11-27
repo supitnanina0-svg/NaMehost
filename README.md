@@ -4,7 +4,7 @@
 
 🌐 **Live Site:** [namehost.namehostingweb.workers.dev](https://workers.dev)   
 🎵 **TikTok:** [@name.host](tiktok.com/@name.host)
-**TikTok:** [@NaMeHostWebSite](https://youtube.com/@namehostwebsite?si=bR7MyovN-X6LeiQV)
+📺 **youtube:** [@NaMeHostWebSite](https://youtube.com/@namehostwebsite?si=bR7MyovN-X6LeiQV)
 ---
 
 ## ✨ Features
