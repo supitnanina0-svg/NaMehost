@@ -3,6 +3,7 @@
 **NaMehost** is a fast, lightweight static web hosting platform built on Cloudflare Workers that lets anyone publish HTML, CSS, and JavaScript websites online in seconds.
 
 🌐 **Live Site:** [namehost.namehostingweb.workers.dev](https://workers.dev)   
+
 🎵 **TikTok:** [@name.host](tiktok.com/@name.host)
 
 📺 **youtube:** [@NaMeHostWebSite](https://youtube.com/@namehostwebsite?si=bR7MyovN-X6LeiQV)
@@ -20,11 +21,11 @@
 ## 🚀 How to Use NaMehost
 
 1. Prepare your static website folder (`index.html`, stylesheets, and scripts).
-2. Go to [NaMehost](https://workers.dev).
+2. Go to [NaMehost](https://namehost.namehostingweb.workers.dev/).
 3. Upload your files and publish your site.
 4. Share your live link anywhere!
 
-Need a step-by-step walkthrough? Watch the full guide on [YouTube](https://youtube.com).
+Need a step-by-step walkthrough? Watch the full guide on [YouTube](https://m.youtube.com/watch?v=vsXqspJYa68).
 
 ---
 
