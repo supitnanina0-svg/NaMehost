@@ -3,9 +3,8 @@
 **NaMehost** is a fast, lightweight static web hosting platform built on Cloudflare Workers that lets anyone publish HTML, CSS, and JavaScript websites online in seconds.
 
 🌐 **Live Site:** [namehost.namehostingweb.workers.dev](https://workers.dev)   
-🎵 **TikTok:** [@name.host](https://tiktok.com)
-**YouTube:** [@NaMeHostWebSite]
-(https://youtube.com/@namehostwebsite?si=bR7MyovN-X6LeiQV)
+🎵 **TikTok:** [@name.host](tiktok.com/@name.host)
+**TikTok:** [@NaMeHostWebSite](https://youtube.com/@namehostwebsite?si=bR7MyovN-X6LeiQV)
 ---
 
 ## ✨ Features
