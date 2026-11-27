@@ -4,6 +4,7 @@
 
 🌐 **Live Site:** [namehost.namehostingweb.workers.dev](https://workers.dev)   
 🎵 **TikTok:** [@name.host](tiktok.com/@name.host)
+
 📺 **youtube:** [@NaMeHostWebSite](https://youtube.com/@namehostwebsite?si=bR7MyovN-X6LeiQV)
 ---
 
@@ -34,9 +35,5 @@ Need a step-by-step walkthrough? Watch the full guide on [YouTube](https://youtu
 
 ---
 
-## 📬 Links & Socials
-
-- **Website:** https://workers.dev
-- **YouTube:** https://youtube.com
-- **TikTok:** https://tiktok.com
-
+## 🛠️ developer
+- **name66666666666664**
