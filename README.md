@@ -40,5 +40,7 @@ Need a step-by-step walkthrough? Watch the full guide on [YouTube](https://m.you
 ## 🛠️ developer
 - **name66666666666664**
 
-- ## 💬 feedback
-- https://docs.google.com/forms/d/e/1FAIpQLSfnX-4QqDhBSufxHRgksVMV0Lh5dd9mD-nvndQocxZTDlEgbQ/viewform
+---
+
+ ## 💬 feedback
+https://docs.google.com/forms/d/e/1FAIpQLSfnX-4QqDhBSufxHRgksVMV0Lh5dd9mD-nvndQocxZTDlEgbQ/viewform
